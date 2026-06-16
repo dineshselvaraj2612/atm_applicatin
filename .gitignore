@@ -1,0 +1,53 @@
+# Dependencies
+frontend/node_modules/
+backend/node_modules/
+
+# Environment variables
+frontend/.env
+backend/.env
+
+# Logs
+frontend/*.log
+backend/*.log
+logs/
+
+# Build folders
+frontend/dist/
+frontend/build/
+backend/dist/
+backend/build/
+
+# Vite
+frontend/.vite/
+
+# Coverage
+frontend/coverage/
+backend/coverage/
+
+# Cache
+frontend/.cache/
+backend/.cache/
+.parcel-cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# TypeScript
+frontend/*.tsbuildinfo
+backend/*.tsbuildinfo
+
+# ESLint cache
+frontend/.eslintcache
+backend/.eslintcache
+
+# Uploads (optional)
+backend/uploads/
